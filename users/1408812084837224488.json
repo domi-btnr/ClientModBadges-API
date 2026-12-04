@@ -3,6 +3,18 @@
         {
             "name": "evil",
             "badge": "https://gb.obamabot.me/02615e17bd856c07c65795cbd1ff599ee3241fa4.jpg"
+        },
+        {
+            "name": "Deepseek",
+            "badge": "https://gb.obamabot.me/12b96bfb67c828749caefefd416bf1419eb22059.png"
+        },
+        {
+            "name": "Claude",
+            "badge": "https://gb.obamabot.me/beaf97e2fc13943072e46798944f9243edcc40f4.png"
+        },
+        {
+            "name": "Gemini",
+            "badge": "https://gb.obamabot.me/6bfacffb5d4839bdd7ef5dde6efd1dc189f5f35c.png"
         }
     ]
 }
