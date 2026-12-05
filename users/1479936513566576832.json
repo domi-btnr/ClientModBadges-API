@@ -1,0 +1,20 @@
+{
+    "BadgeVault": [
+        {
+            "name": "monero",
+            "badge": "https://gb.obamabot.me/bc28decb8e4455b1537f40487a9c4259bde9eb75.png"
+        },
+        {
+            "name": "fullstack",
+            "badge": "https://gb.obamabot.me/d44880268e9185cad479e649ee0e6330d7d7baed.png"
+        },
+        {
+            "name": "linux",
+            "badge": "https://gb.obamabot.me/7b4ef6cb9bb0d7fa1772c9fcbd94aacd117b3d6f.png"
+        },
+        {
+            "name": "cloudflare",
+            "badge": "https://gb.obamabot.me/8fe93c64f43db152389d72ef46f7cf47134698ba.png"
+        }
+    ]
+}
