@@ -1,10 +1,6 @@
 {
     "BadgeVault": [
         {
-            "name": "Genderfluid Queen",
-            "badge": "https://gb.obamabot.me/686895c195d854cd4c297bb3995d0326ae4daf29.png"
-        },
-        {
             "name": "Mirou Fan",
             "badge": "https://gb.obamabot.me/bb09d3f6b0aaa133637883d455064bf4bec2b99f.png"
         },
@@ -19,6 +15,10 @@
         {
             "name": "Jolly Tamarin",
             "badge": "https://gb.obamabot.me/5e6e28d606a8f4f75afa1facfce5df95caee8167.png"
+        },
+        {
+            "name": "❤︎",
+            "badge": "https://gb.obamabot.me/d363037c80102a204197c7e6ca309d35f9ff27cc.jpg"
         }
     ]
 }
