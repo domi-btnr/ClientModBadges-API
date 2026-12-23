@@ -8,5 +8,11 @@
             "name": "YouTube",
             "badge": "https://gb.obamabot.me/54c8f9be025c71d0e112a428319f5bd7927e7acd.png"
         }
+    ],
+    "Vencord": [
+        {
+            "name": "Claude Enjoyer",
+            "badge": "https://badges.vencord.dev/badges/652920553866526780/df766f1d2dad249fbaa10cb62172dc5ca5e397ed.webp"
+        }
     ]
 }
