@@ -1,11 +1,11 @@
 {
     "Vencord": [
         {
-            "badge": "https://badges.vencord.dev/badges/254684315282046977/7ffb658a743d510f548942fd8fad8c274a5a1c39.webp"
-        },
-        {
             "name": "Ťw1X",
             "badge": "https://badges.vencord.dev/badges/254684315282046977/43030ca677f72b34d02543191fabf76ad93606aa.webp"
+        },
+        {
+            "badge": "https://badges.vencord.dev/badges/254684315282046977/7ffb658a743d510f548942fd8fad8c274a5a1c39.webp"
         }
     ]
 }
